@@ -28,3 +28,14 @@ Move a bundle back into `../policies/` to restore it; rebuild the package if usi
 | [ftuwther](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_rigid_rough_ppo/runs/ftuwther) | [./g1_29dof_rigid_locomotion_ftuwther/](./g1_29dof_rigid_locomotion_ftuwther/) | `model_23000.pt` |
 
 `g1_mpm_locomotion_876gqr97` was exported with the tilting-sand balance task, which uses zero velocity commands.
+
+## Archived on 2026-11-15
+
+| W&B run | Bundle path | Checkpoint |
+| --- | --- | --- |
+| `hiwy2c7j` (local PhysX/RFT checkpoint) | [./g1_rft_locomotion_hiwy2c7j/](./g1_rft_locomotion_hiwy2c7j/) | `model_18500.pt` |
+| [kyfj909z](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_contact_benchmark/runs/kyfj909z) | [./g1_rft_locomotion_kyfj909z/](./g1_rft_locomotion_kyfj909z/) | `model_19999.pt` |
+| [lpwxe5i0](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_contact_benchmark/runs/lpwxe5i0) | [./g1_rft_locomotion_lpwxe5i0/](./g1_rft_locomotion_lpwxe5i0/) | `model_15000.pt` |
+| [0s01bqjj](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_soft_vae_student_tcn/runs/0s01bqjj) | [./g1_rft_student_0s01bqjj/](./g1_rft_student_0s01bqjj/) | `model_18500.pt` |
+| [2jiewizp](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_locomotion/runs/2jiewizp) | [./g1_rigid_locomotion_2jiewizp/](./g1_rigid_locomotion_2jiewizp/) | `model_19999.pt` |
+| [ioo32x36](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_contact_benchmark/runs/ioo32x36) | [./g1_rigid_locomotion_ioo32x36/](./g1_rigid_locomotion_ioo32x36/) | `model_15500.pt` |

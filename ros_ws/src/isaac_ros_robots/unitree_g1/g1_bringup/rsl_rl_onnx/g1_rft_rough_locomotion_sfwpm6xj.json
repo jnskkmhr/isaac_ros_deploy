@@ -1,0 +1,36 @@
+{
+  "name": "g1_rft_rough_locomotion_sfwpm6xj",
+  "wandb_run": "sfwpm6xj",
+  "wandb_project": "g1_29dof_contact_benchmark",
+  "wandb_entity": "jnskkmr",
+  "checkpoint": "model_19999.pt",
+  "checkpoint_sha256": "2e5ed20da85fc48693c9db1242db6458cb520e785e695113e62d019cf55cf978",
+  "run_state": "finished",
+  "observation_groups": [
+    "policy",
+    "command"
+  ],
+  "observation_group_sizes": [
+    930,
+    7
+  ],
+  "history_order": "Oldest to newest within each policy term; command is current only.",
+  "command_quaternion_order": "xyzw, matching ROS and the training command",
+  "export_method": "RSL-RL OnPolicyRunner.export_policy_to_onnx",
+  "input_name": "obs",
+  "input_shape": [
+    1,
+    937
+  ],
+  "output_name": "actions",
+  "output_shape": [
+    1,
+    29
+  ],
+  "includes_observation_normalization": false,
+  "includes_observation_preprocessing": false,
+  "includes_action_scaling": false,
+  "validation_steps": 100,
+  "max_absolute_error_vs_pytorch": 7.62939453125e-06,
+  "sha256": "2b4002129ad60de65cafb1a5f8c790c2cbc2bbb99b02ad17418df0c1c58c28c4"
+}

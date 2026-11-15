@@ -1,0 +1,36 @@
+{
+  "name": "g1_rft_flat_locomotion_u4za5id6",
+  "wandb_run": "u4za5id6",
+  "wandb_project": "g1_29dof_contact_benchmark",
+  "wandb_entity": "jnskkmr",
+  "checkpoint": "model_19999.pt",
+  "checkpoint_sha256": "d5a3db14874aad9044cb2d3a6c53e8c93ff7c3917b5ae9b6606313300f2ce5c0",
+  "run_state": "finished",
+  "observation_groups": [
+    "policy",
+    "command"
+  ],
+  "observation_group_sizes": [
+    930,
+    7
+  ],
+  "history_order": "Oldest to newest within each policy term; command is current only.",
+  "command_quaternion_order": "xyzw, matching ROS and the training command",
+  "export_method": "RSL-RL OnPolicyRunner.export_policy_to_onnx",
+  "input_name": "obs",
+  "input_shape": [
+    1,
+    937
+  ],
+  "output_name": "actions",
+  "output_shape": [
+    1,
+    29
+  ],
+  "includes_observation_normalization": false,
+  "includes_observation_preprocessing": false,
+  "includes_action_scaling": false,
+  "validation_steps": 100,
+  "max_absolute_error_vs_pytorch": 4.76837158203125e-06,
+  "sha256": "169564c2b1c4d5bdc71c7a6dee9d7e39516fa2f3b74a2c1295ace977fff8c359"
+}
