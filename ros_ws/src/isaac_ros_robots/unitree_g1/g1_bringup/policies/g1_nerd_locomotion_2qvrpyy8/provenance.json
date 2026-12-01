@@ -1,0 +1,118 @@
+{
+  "wandb_run": "2qvrpyy8",
+  "wandb_project": "g1_29dof_mpm_mixed_terrain",
+  "wandb_entity": "jnskkmr",
+  "checkpoint": "model_19999.pt",
+  "run_state": "finished",
+  "run_name": "2026-11-26_07-57-20_g1-nerd-mixed-fix-1",
+  "capture_task": "IsaacContrib-Velocity-Rough-G1-29dof-Rigid-Play",
+  "capture_note": "Captured with the saved NeRD observation and action configuration, initial pose, and actuator gains. Training IMU bias disabled for deployment.",
+  "name": "g1_nerd_locomotion_2qvrpyy8",
+  "checkpoint_sha256": "56967bda8f5a3d3406112cac18dbc8f889b6ce3e7a4803281011d52439a56d78",
+  "export_date": "2026-12-01",
+  "export_checkout": "/home/jkamohara/isaac/IsaacLab",
+  "policy_frequency_hz": 50,
+  "observation_groups": [
+    "policy",
+    "command"
+  ],
+  "observation_group_sizes": [
+    930,
+    7
+  ],
+  "history_length": 10,
+  "history_order": "Oldest to newest within each policy term; command is current only.",
+  "command_quaternion_order": "xyzw, matching ROS and the training command",
+  "action_scale": 0.25,
+  "action_joint_names": [
+    "left_hip_pitch_joint",
+    "left_hip_roll_joint",
+    "left_hip_yaw_joint",
+    "left_knee_joint",
+    "left_ankle_pitch_joint",
+    "left_ankle_roll_joint",
+    "right_hip_pitch_joint",
+    "right_hip_roll_joint",
+    "right_hip_yaw_joint",
+    "right_knee_joint",
+    "right_ankle_pitch_joint",
+    "right_ankle_roll_joint",
+    "waist_yaw_joint",
+    "waist_roll_joint",
+    "waist_pitch_joint",
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_joint",
+    "left_wrist_roll_joint",
+    "left_wrist_pitch_joint",
+    "left_wrist_yaw_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_joint",
+    "right_wrist_roll_joint",
+    "right_wrist_pitch_joint",
+    "right_wrist_yaw_joint"
+  ],
+  "default_joint_positions": [
+    -0.31200000643730164,
+    0.0,
+    0.0,
+    0.6690000295639038,
+    -0.3630000054836273,
+    0.0,
+    -0.31200000643730164,
+    0.0,
+    0.0,
+    0.6690000295639038,
+    -0.3630000054836273,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.20000000298023224,
+    0.20000000298023224,
+    0.0,
+    0.6000000238418579,
+    0.0,
+    0.0,
+    0.0,
+    0.20000000298023224,
+    -0.20000000298023224,
+    0.0,
+    0.6000000238418579,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "checkpoint_selection": "Highest-numbered uploaded checkpoint at export time.",
+  "export_validation_examples": 5,
+  "ros_adaptation_validation_steps": 100,
+  "ros_adaptation_max_absolute_error": 0.0,
+  "native_actor_max_absolute_error": 0.0,
+  "validation": "100 steps: observation history, projected gravity, heading quaternion order, raw actions, scaled targets, default pose, and PD gains.",
+  "native_validation": {
+    "validation_steps": 100,
+    "max_absolute_error_vs_checkpoint": 3.337860107421875e-06,
+    "inputs": [
+      {
+        "name": "obs",
+        "shape": [
+          1,
+          937
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "actions",
+        "shape": [
+          1,
+          29
+        ]
+      }
+    ],
+    "loaded_actor_tensors": 9
+  }
+}

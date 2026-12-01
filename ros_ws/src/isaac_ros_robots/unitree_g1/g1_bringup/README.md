@@ -763,6 +763,7 @@ Select a bundle directory name with `policy:=NAME`.
 | [j0scsgdy](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_mpm_mixed_terrain/runs/j0scsgdy) | [policies/g1_mpm_locomotion_j0scsgdy/](policies/g1_mpm_locomotion_j0scsgdy/) | `model_19999.pt` |
 | [nofmls54](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_mpm_mixed_terrain/runs/nofmls54) | [policies/g1_mpm_locomotion_nofmls54/](policies/g1_mpm_locomotion_nofmls54/) | `model_19999.pt` |
 | [train_scratch_cache_slots16_mirror_sky64_from10500](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_mpm_mixed_terrain/runs/train_scratch_cache_slots16_mirror_sky64_from10500) | [policies/g1_mpm_locomotion_sky64/](policies/g1_mpm_locomotion_sky64/) | `model_12000.pt` |
+| [2qvrpyy8](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_mpm_mixed_terrain/runs/2qvrpyy8) | [policies/g1_nerd_locomotion_2qvrpyy8/](policies/g1_nerd_locomotion_2qvrpyy8/) | `model_19999.pt` |
 
 Run IDs and checkpoint filenames come from each bundle's `provenance.json`.
 
