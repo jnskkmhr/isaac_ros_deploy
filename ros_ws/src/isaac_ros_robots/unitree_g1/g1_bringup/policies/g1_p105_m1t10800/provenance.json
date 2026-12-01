@@ -1,0 +1,29 @@
+{
+ "name": "g1_p105_m1t10800",
+ "policy": "m1t10800.npz",
+ "policy_sha256": "a731f4c10263d7209d97fefc325c56108d5aea7f8b55dccc0a97d5582ab8c762",
+ "onnx_sha256": "0c3f283f7a8331423225486fdda7791e3b5641bae0b8f758385edb157fb4d90e",
+ "trained_on": "sand surface surrogate (per-element force model), NVIDIA Newton / MuJoCo-Warp articulation; not Isaac Lab",
+ "policy_frequency_hz": 50,
+ "template_bundle": "g1_sand_surrogate_ej3_asloaded",
+ "template_repository_commit": "2dac19cc5e23d81090b8f792afd8011aac0d23a8",
+ "changes_to_template": [
+  "actor weights replaced (same layer sizes); our observation normaliser folded into the first layer"
+ ],
+ "observation_note": "Training used NO sensor noise and no action delay (the run's own configuration: history_noise false, delay_share 0); the gravity reading carried a random roll and pitch bias of up to 3 degrees. Deployment uses the measured values. Scales, history and order are the template's.",
+ "robot_file": "g1_asloaded_free_ankle.json",
+ "status": "Simulation only (learned sand model, MPM sand, the deploy stack's MuJoCo launch). Never run on a robot.",
+ "checkpoint": "g1_p105_m1t10800_actor.pt",
+ "checkpoint_sha256": "959dab4a9b3ebf4c60b0d9b4dd90a892b04da37009edd31e3ee07a89d82b256e",
+ "checkpoint_note": "The actor's weights and its observation normaliser as a PyTorch state dict of tensors (torch.save; keys mean, std, net.<i>.weight, net.<i>.bias), in this folder, written from the tested policy file m1t10800.npz. It is not a training checkpoint of an OnPolicyRunner: the training kept its state in its own format. Loaded back, it gives the tested policy's actions to 4.6e-06 on 10,000 drawn observations.",
+ "wandb_run": "",
+ "wandb_note": "No W&B run: this policy was not trained under W&B. The empty value is deliberate.",
+ "robot_file_note": "Trained on manifests/sim2real/g1_asloaded_free_ankle.json: the robot as the deploy stack's MuJoCo model loads it, WITHOUT a shin-on-foot stop of the ankle pitch. Not read on a model with that stop.",
+ "training_ground": "Half of 8,192 robots on a rigid floor (MuJoCo Warp's own contact with the deploy MJCF's foot-floor values: friction 0.8, solref 0.01 1, margin 0), half on the learned sand model v4fs-land-s2 (sha256 8119ff85c706f6ea55c471737e093318b6e95726b7eb0a98c163b19a6832614d; tracked memory, 6 solve steps, strength 0.6 to 1.5 times, a fifth of the sand robots on firm sand); a field of planes at 0, 5 and 10 degrees.",
+ "training_randomisation": "Drive gains 0.9 to 1.1 times, 0 to 5 kg on the torso, pushes of 1.0 m/s every 10 to 15 s, a roll and pitch bias of the gravity reading of up to 3 degrees. NO sensor noise and NO action delay (the run's config.json: task.history_noise false, task.delay_share 0.0; read on 2026-12-01).",
+ "training_task": "reward set author_bc77a1a4 (the deploy stack's sand task's 24 terms) with a tracking ramp; commands vx -0.5 to 1.0, vy and wz +-0.5; a fifth of the commands zero; mirrored learning; PPO, seed 0.",
+ "audit": "Not audited. One seed. Every read named in the README is this session's own.",
+ "training_run": "sim2real-p81/m1-s0 (LHR job 998601 list sim2real_p105_m.txt line 1; trainer snapshot code-sim2real-37), from nothing, 3 h",
+ "save": "policy_t010800s.npz: the save at 3 h (10,800 s) of training. NOT a later one: the same run continued to 4 h lost the stand on the rigid floor.",
+ "seed": 0
+}
