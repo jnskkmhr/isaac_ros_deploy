@@ -32,7 +32,10 @@ class PolicyBundlesTest(unittest.TestCase):
                 self.assertEqual(manager_rate / decimation, 50.0)
                 provenance = json.loads((bundle.parent / 'provenance.json').read_text())
                 self.assertTrue(provenance['checkpoint'].endswith('.pt'))
-                self.assertIn(provenance['wandb_run'], bundle.stem)
+                if 'name' in provenance:
+                    self.assertEqual(provenance['name'], bundle.stem)
+                else:
+                    self.assertIn(provenance['wandb_run'], bundle.stem)
                 self.assertEqual(provenance['policy_frequency_hz'], 50)
                 for name, model in config['models'].items():
                     parameters = model['parameters']

@@ -435,7 +435,7 @@ pipeline:
     - IsaacContrib-Velocity-Rough-G1-29dof-Rigid-Play/h_policy_projected_gravity_in
     IsaacContrib-Velocity-Rough-G1-29dof-Rigid-Play/last_action_out:
     - IsaacContrib-Velocity-Rough-G1-29dof-Rigid-Play/last_action_in
-  initial_values: g1_mpm_locomotion_train_scratch_cache_slots16_mirror_sky64_from10500_initial_values.safetensors
+  initial_values: g1_mpm_locomotion_sky64_initial_values.safetensors
   inputs:
     IsaacContrib-Velocity-Rough-G1-29dof-Rigid-Play:
     - robot_root_ang_vel_b

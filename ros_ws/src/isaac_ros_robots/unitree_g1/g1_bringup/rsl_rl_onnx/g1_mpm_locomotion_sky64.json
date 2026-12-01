@@ -1,5 +1,5 @@
 {
-  "name": "g1_mpm_locomotion_train_scratch_cache_slots16_mirror_sky64_from10500",
+  "name": "g1_mpm_locomotion_sky64",
   "wandb_run": "train_scratch_cache_slots16_mirror_sky64_from10500",
   "wandb_project": "g1_29dof_mpm_mixed_terrain",
   "wandb_entity": "jnskkmr",

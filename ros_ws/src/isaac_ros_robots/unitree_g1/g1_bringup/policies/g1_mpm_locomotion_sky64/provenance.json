@@ -7,7 +7,7 @@
   "run_name": "2026-12-01_17-19-06_train_scratch_cache_slots16_mirror_sky64_from10500",
   "capture_task": "IsaacContrib-Velocity-Rough-G1-29dof-Rigid-Play",
   "capture_note": "Captured with the saved MPM observation and action configuration, initial pose, and actuator gains. Training IMU bias disabled for deployment.",
-  "name": "g1_mpm_locomotion_train_scratch_cache_slots16_mirror_sky64_from10500",
+  "name": "g1_mpm_locomotion_sky64",
   "checkpoint_sha256": "b84022ed4a2f213557948915e6975b20c9c45a58331d542d2e9abef1458436c9",
   "export_date": "2026-12-01",
   "export_checkout": "/home/jkamohara/isaac/IsaacLab",
