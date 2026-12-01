@@ -758,6 +758,8 @@ Select a bundle directory name with `policy:=NAME`.
 | [u4za5id6](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_contact_benchmark/runs/u4za5id6) | [policies/g1_rft_flat_locomotion_u4za5id6/](policies/g1_rft_flat_locomotion_u4za5id6/) | `model_19999.pt` |
 | [3qymp37c](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_contact_benchmark/runs/3qymp37c) | [policies/g1_rigid_rough_locomotion_3qymp37c/](policies/g1_rigid_rough_locomotion_3qymp37c/) | `model_19999.pt` |
 | [sfwpm6xj](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_contact_benchmark/runs/sfwpm6xj) | [policies/g1_rft_rough_locomotion_sfwpm6xj/](policies/g1_rft_rough_locomotion_sfwpm6xj/) | `model_19999.pt` |
+| [6t0h2ud8](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_contact_benchmark/runs/6t0h2ud8) | [policies/g1_rft_rough_locomotion_6t0h2ud8/](policies/g1_rft_rough_locomotion_6t0h2ud8/) | `model_19999.pt` |
+| [j0scsgdy](https://forge.coreweave.com/wandb/jnskkmr/g1_29dof_mpm_mixed_terrain/runs/j0scsgdy) | [policies/g1_mpm_locomotion_j0scsgdy/](policies/g1_mpm_locomotion_j0scsgdy/) | `model_19999.pt` |
 
 Run IDs and checkpoint filenames come from each bundle's `provenance.json`.
 
