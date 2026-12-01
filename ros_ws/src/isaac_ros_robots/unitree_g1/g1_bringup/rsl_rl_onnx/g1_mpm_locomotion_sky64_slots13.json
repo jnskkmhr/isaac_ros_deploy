@@ -1,0 +1,36 @@
+{
+  "name": "g1_mpm_locomotion_sky64_slots13",
+  "wandb_run": "train_scratch_cache_slots13_mirror_sky64",
+  "wandb_project": "g1_29dof_mpm_mixed_terrain",
+  "wandb_entity": "jnskkmr",
+  "checkpoint": "model_10500.pt",
+  "checkpoint_sha256": "8ec5035956a23aa8b0331ca0a4ab25851b5a0ab55314750b4474fdeb4e551d75",
+  "run_state": "failed",
+  "observation_groups": [
+    "policy",
+    "command"
+  ],
+  "observation_group_sizes": [
+    930,
+    7
+  ],
+  "history_order": "Oldest to newest within each policy term; command is current only.",
+  "command_quaternion_order": "xyzw, matching ROS and the training command",
+  "export_method": "RSL-RL OnPolicyRunner.export_policy_to_onnx",
+  "input_name": "obs",
+  "input_shape": [
+    1,
+    937
+  ],
+  "output_name": "actions",
+  "output_shape": [
+    1,
+    29
+  ],
+  "includes_observation_normalization": false,
+  "includes_observation_preprocessing": false,
+  "includes_action_scaling": false,
+  "validation_steps": 100,
+  "max_absolute_error_vs_pytorch": 3.337860107421875e-06,
+  "sha256": "b94c68708c6a9c30b88defa8672ab14d05dd3ebcc257349152d9736fc51461dd"
+}
