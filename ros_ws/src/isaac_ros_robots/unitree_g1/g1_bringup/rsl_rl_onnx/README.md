@@ -19,6 +19,7 @@ The six MPM/NeRD/ROM actors concatenate `policy` (930 values) then `command` (7 
 | [g1_rft_rough_locomotion_sfwpm6xj.onnx](g1_rft_rough_locomotion_sfwpm6xj.onnx) | `model_19999.pt` | finished | 937 | 29 |
 | [g1_rft_rough_locomotion_6t0h2ud8.onnx](g1_rft_rough_locomotion_6t0h2ud8.onnx) | `model_19999.pt` | finished | 937 | 29 |
 | [g1_mpm_locomotion_j0scsgdy.onnx](g1_mpm_locomotion_j0scsgdy.onnx) | `model_19999.pt` | finished | 937 | 29 |
+| [g1_mpm_locomotion_nofmls54.onnx](g1_mpm_locomotion_nofmls54.onnx) | `model_19999.pt` | finished | 937 | 29 |
 
 All models were checked over 100 inference steps. LEAPP raw action outputs matched native ONNX outputs; maximum difference against PyTorch was below 0.00001. `running` means the latest available checkpoint is not yet a completed training run.
 
