@@ -1,0 +1,22 @@
+{
+ "name": "g1_sand_surrogate_gf1_freeankle",
+ "policy": "policy_t036000s.npz",
+ "policy_sha256": "be1fe24222f46f3bd6b34dc30a5b34351dafe829757e05469fc68086d42387fd",
+ "onnx_sha256": "40652aa8635273e5be237f6a517ee935d117d02e3385562b0ad2a48ced0b849d",
+ "trained_on": "sand surface surrogate (per-element force model), NVIDIA Newton / MuJoCo-Warp articulation; not Isaac Lab",
+ "policy_frequency_hz": 50,
+ "template_bundle": "g1_mpm_locomotion_jqur5jhm",
+ "template_repository_commit": "2dac19cc5e23d81090b8f792afd8011aac0d23a8",
+ "changes_to_template": [
+  "actor weights replaced (same layer sizes); our observation normaliser folded into the first layer"
+ ],
+ "observation_note": "Training used uniform noise on angular velocity (0.2 rad/s), projected gravity (0.05), joint positions (0.01 rad) and joint velocities (1.5 rad/s); deployment uses the measured values. Scales, history and order are the template's.",
+ "robot_file": "g1_asloaded_free_ankle.json",
+ "status": "Simulation only (surrogate, MPM sand, rigid ground). Never run on a robot.",
+ "template_note": "exported from our bundle g1_sand_surrogate_ej3_asloaded, itself made from g1_mpm_locomotion_jqur5jhm with only the actor replaced; an export of ej3 from it reproduces the ej3 bundle byte for byte",
+ "checkpoint": "g1_sand_surrogate_gf1_freeankle_actor.pt",
+ "checkpoint_sha256": "c8ebd7ca18a26f6c18c236d4aeeb847d87c03824e45ec2974fe42a63c1d3e6e1",
+ "checkpoint_note": "The actor's weights and its observation normaliser as a PyTorch state dict of tensors (torch.save; keys mean, std, net.<i>.weight, net.<i>.bias), in this folder, written from the tested policy file policy_t036000s.npz. It is not a training checkpoint of an OnPolicyRunner: the training kept its state in its own format. Loaded back, it gives the tested policy's actions to 7.4e-06 and the bare actor's ONNX file's to 7.2e-06 on 10,000 drawn observations.",
+ "wandb_run": "",
+ "wandb_note": "No W&B run: this policy was not trained under W&B. The empty value is deliberate."
+}

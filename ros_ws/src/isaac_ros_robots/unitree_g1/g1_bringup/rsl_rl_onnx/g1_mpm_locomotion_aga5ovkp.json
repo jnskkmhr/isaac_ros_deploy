@@ -1,0 +1,36 @@
+{
+  "name": "g1_mpm_locomotion_aga5ovkp",
+  "wandb_run": "aga5ovkp",
+  "wandb_project": "g1_29dof_mpm_mixed_terrain",
+  "wandb_entity": "jnskkmr",
+  "checkpoint": "model_16500.pt",
+  "checkpoint_sha256": "4eddd924f8af263033923931b001c62f36b4fdb259e3b3a8c377c55806e35f51",
+  "run_state": "running",
+  "observation_groups": [
+    "policy",
+    "command"
+  ],
+  "observation_group_sizes": [
+    930,
+    7
+  ],
+  "history_order": "Oldest to newest within each policy term; command is current only.",
+  "command_quaternion_order": "xyzw, matching ROS and the training command",
+  "export_method": "RSL-RL OnPolicyRunner.export_policy_to_onnx",
+  "input_name": "obs",
+  "input_shape": [
+    1,
+    937
+  ],
+  "output_name": "actions",
+  "output_shape": [
+    1,
+    29
+  ],
+  "includes_observation_normalization": false,
+  "includes_observation_preprocessing": false,
+  "includes_action_scaling": false,
+  "validation_steps": 100,
+  "max_absolute_error_vs_pytorch": 4.291534423828125e-06,
+  "sha256": "d6fb90cc2ea7cfb0b82dadc6ced2c4ec9ae41233cc7d0fc43de1b441ef9b0e60"
+}

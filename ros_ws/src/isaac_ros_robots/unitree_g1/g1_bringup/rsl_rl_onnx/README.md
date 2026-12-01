@@ -17,6 +17,7 @@ The six MPM/NeRD/ROM actors concatenate `policy` (930 values) then `command` (7 
 | [g1_rft_flat_locomotion_u4za5id6.onnx](g1_rft_flat_locomotion_u4za5id6.onnx) | `model_19999.pt` | finished | 937 | 29 |
 | [g1_rigid_rough_locomotion_3qymp37c.onnx](g1_rigid_rough_locomotion_3qymp37c.onnx) | `model_19999.pt` | finished | 937 | 29 |
 | [g1_rft_rough_locomotion_sfwpm6xj.onnx](g1_rft_rough_locomotion_sfwpm6xj.onnx) | `model_19999.pt` | finished | 937 | 29 |
+| [g1_mpm_locomotion_aga5ovkp.onnx](g1_mpm_locomotion_aga5ovkp.onnx) | `model_16500.pt` | running | 937 | 29 |
 | [g1_rft_rough_locomotion_6t0h2ud8.onnx](g1_rft_rough_locomotion_6t0h2ud8.onnx) | `model_19999.pt` | finished | 937 | 29 |
 | [g1_mpm_locomotion_j0scsgdy.onnx](g1_mpm_locomotion_j0scsgdy.onnx) | `model_19999.pt` | finished | 937 | 29 |
 | [g1_mpm_locomotion_nofmls54.onnx](g1_mpm_locomotion_nofmls54.onnx) | `model_19999.pt` | finished | 937 | 29 |
